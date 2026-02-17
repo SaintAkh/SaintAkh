@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [SaintAkh]
+# 👋 Hi, I'm SaintAkh
 
 🚀 Junior Blockchain Developer | Web3 Enthusiast
 
