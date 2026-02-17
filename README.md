@@ -30,5 +30,5 @@
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"/> 
   Voting dApp – Decentralized voting system
   
-## 📫 Contact
+## <img src="https://img.icons8.com/fluency/48/telegram-app.png" width="24"/> Contact
 [![Telegram](https://img.shields.io/badge/Telegram-@perc19-2CA5E0?logo=telegram&logoColor=white)](https://t.me/perc19)
