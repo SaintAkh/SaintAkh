@@ -14,9 +14,9 @@ Currently learning Solidity and Ethereum ecosystem.
 - Node.js
 
 ## 📂 Projects
-- ERC-20 Token (coming soon)
-- NFT Mint dApp (coming soon)
-- Voting dApp (coming soon)
+- ERC-20 Token 
+- NFT Mint dApp 
+- Voting dApp 
 
 ## 📫 Contact
 - Telegram: @perc19
