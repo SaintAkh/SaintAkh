@@ -31,4 +31,4 @@
   Voting dApp – Decentralized voting system
   
 ## 📫 Contact
-- Telegram: @perc19
+[![Telegram](https://img.shields.io/badge/Telegram-@perc19-2CA5E0?logo=telegram&logoColor=white)](https://t.me/perc19)
