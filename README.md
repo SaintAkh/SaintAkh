@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm [SaintAkh]
 
-<!--
-**SaintAkh/SaintAkh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Junior Blockchain Developer | Web3 Enthusiast
 
-Here are some ideas to get you started:
+## 🧠 About me
+I build smart contracts and Web3 applications.
+Currently learning Solidity and Ethereum ecosystem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚒️ Tech Stack
+- JavaScript / TypeScript
+- Solidity
+- React / Next.js
+- Hardhat / Foundry
+- Node.js
+
+## 📂 Projects
+- ERC-20 Token (coming soon)
+- NFT Mint dApp (coming soon)
+- Voting dApp (coming soon)
+
+## 📫 Contact
+- Telegram: @perc19
